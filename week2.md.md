@@ -9,6 +9,18 @@
 * [特殊符號表](https://dev.w3.org/html5/html-author/charref?fbclid=IwAR0R3BOSHPEg6kA4K733XnMtaTF9oJQkmAwcZfDMhqaW1a47QfewZ_zDUx0)
 
 * [色彩筆記](color.md)
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>The style Attribute</h2>
+<p>The style attribute is used to add styles to an element, such as color:</p>
+
+<p style="color:#00000f;">This is a red paragraph.</p>
+
+</body>
+</html>
+
 
 ```html
 <!DOCTYPE html>
