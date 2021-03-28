@@ -115,5 +115,7 @@
 </html>
 ```
 
-原本應顯示 一般 紅色 藍色 大字
-此處顯示不出來
+原本應顯示 一般 紅色 藍色 大字<br>
+此處顯示不出來<br>
+forn-family 字體<br>
+background-color 背景顏色<br>
