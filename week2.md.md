@@ -37,6 +37,7 @@
 ```
 #不是個好做法 建議寫在CSS區塊裡面 可以整個區塊染色
 <br><br><br><br>
+## 超連結
 超連結的網頁建議加雙引號 雖在HTML裡面都可以用 但可減少出錯頻率
 ```html
 <a href="https://www.w3schools.com/html/">Visit our HTML tutorial</a>
@@ -44,7 +45,7 @@
 <a href=https://www.w3schools.com/html/>Visit our HTML tutorial</a>
 ```
 上者為佳
-
+## pre
 <!DOCTYPE html>
 <html>
 <body>
