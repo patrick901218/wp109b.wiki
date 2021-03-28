@@ -1,7 +1,14 @@
 # 第一周筆記
 
 ##超連結
-<a href="https://www.w3schools.com/html/default.asp"</a>
+<!DOCTYPE html>
+<html>
+<body>
+
+<a href="https://www.w3schools.com/html/default.asp">網站</a>
+
+</body>
+</html>
 
 ```html
 <!DOCTYPE html>
