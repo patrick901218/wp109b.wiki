@@ -5,7 +5,7 @@
 <html>
 <body>
 
-<a href="https://www.w3schools.com/html/default.asp">網站</a>
+<a href="https://www.w3schools.com/html/default.asp">w3school</a>
 
 </body>
 </html>
