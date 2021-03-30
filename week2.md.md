@@ -8,6 +8,8 @@
 
 * [特殊符號表](https://dev.w3.org/html5/html-author/charref?fbclid=IwAR0R3BOSHPEg6kA4K733XnMtaTF9oJQkmAwcZfDMhqaW1a47QfewZ_zDUx0)
 
+* [Html Input Types](https://www.w3schools.com/html/html_form_input_types.asp)
+
 * [色彩筆記](color.md)
 <!DOCTYPE html>
 <html>
