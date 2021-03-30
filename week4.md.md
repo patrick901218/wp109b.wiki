@@ -55,23 +55,7 @@
 <!DOCTYPE html>
 <html>
 <head>
-<style>
-ul {
-  list-style-type: none;
-  margin: 0;
-  padding: 0;
-}
-li a {
- display: block;
- color: #000;
- padding: 8px 16px;
- text-decoration: none;
-}
-li a:hover {
-	background-color: #555;
-    color: white;
-}
-</style>
+
 </head>
 <body>
 <p>In this example, we remove the bullets from the list, and its default padding and margin.</p>
