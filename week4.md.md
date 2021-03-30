@@ -1,6 +1,6 @@
 # CSS第二周
 
-## inline-block
+## inline-block 實用
 * [範例](https://www.w3schools.com/css/tryit.asp?filename=trycss_inline-block_nav)
 
 ```css
@@ -39,3 +39,7 @@
 </body>
 </html>
 ```
+
+## combinators
+
+* [連結](https://www.w3schools.com/css/css_combinators.asp)
