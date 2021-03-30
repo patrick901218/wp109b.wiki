@@ -2,6 +2,7 @@
 
 ## inline-block
 * [範例](https://www.w3schools.com/css/tryit.asp?filename=trycss_inline-block_nav)
+
 <!DOCTYPE html>
 <html>
 <head>
