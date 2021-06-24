@@ -18,15 +18,15 @@ Javasript 的for可以用不一樣的格式(跟phython較像)
 ```
 
 以下網址可以在開發人員工具中操作，學習
-```html
-<!DOCTYPE html>
-<html>
-<body>
 programmermedia.org/root/陳鍾誠/書籍/JavaScript/基礎/string.md?fbclid=IwAR1QLCsv1TfScre0PPeh_LjiyIGL84d6-FXKQcmURvPcWfuiRiSfY-BpmxQ
 programmermedia.org/root/陳鍾誠/書籍/JavaScript/基礎/array.md
-<a href="https://programmermedia.org/root/陳鍾誠/書籍/JavaScript/基礎/string.md?fbclid=IwAR1QLCsv1TfScre0PPeh_LjiyIGL84d6-FXKQcmURvPcWfuiRiSfY-BpmxQ">w3school</a>
-<a hred="programmermedia.org/root/陳鍾誠/書籍/JavaScript/基礎/array.md"></a>
 
-</body>
-</html>
+
+```
+list.push代表把物件推到最後面
+list.join(‘a’)代表每個物件加上’a ’
+```
+ascii codes和 Unicode 前128碼相同
+```
+==是值相等但型態可以不相等，===是值相等型態也相，Javascript中用===較多
 ```
