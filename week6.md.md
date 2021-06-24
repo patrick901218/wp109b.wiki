@@ -18,8 +18,10 @@ Javasript 的for可以用不一樣的格式(跟phython較像)
 ```
 
 以下網址可以在開發人員工具中操作，學習
-programmermedia.org/root/陳鍾誠/書籍/JavaScript/基礎/string.md?fbclid=IwAR1QLCsv1TfScre0PPeh_LjiyIGL84d6-FXKQcmURvPcWfuiRiSfY-BpmxQ
-programmermedia.org/root/陳鍾誠/書籍/JavaScript/基礎/array.md
+
+[連結一](http://programmermedia.org/root/%E9%99%B3%E9%8D%BE%E8%AA%A0/%E6%9B%B8%E7%B1%8D/JavaScript/%E5%9F%BA%E7%A4%8E/string.md?fbclid=IwAR1QLCsv1TfScre0PPeh_LjiyIGL84d6-FXKQcmURvPcWfuiRiSfY-BpmxQ)
+
+[連結二](programmermedia.org/root/陳鍾誠/書籍/JavaScript/基礎/array.md)
 
 
 ```
