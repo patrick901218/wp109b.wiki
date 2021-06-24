@@ -6,3 +6,5 @@
   color: red;
 }
 ```
+
+[All CSS Simple Selectors](https://www.w3schools.com/css/css_selectors.asp)
